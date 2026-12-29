@@ -6,6 +6,7 @@
 
 | 平台 | 安装文件 | 使用方式 |
 | --- | --- | --- |
+| Windows x64（Intel、AMD 64 位电脑） | `Axiom-Earth-版本号-Windows-x64.zip` | 完整解压到可写入的目录，运行 `Axiom Earth.exe`。请保留同目录下的资源和运行库。 |
 | Windows ARM64 | `Axiom-Earth-版本号-Windows-ARM64.zip` | 完整解压到可写入的目录，运行 `Axiom Earth.exe`。请保留同目录下的资源和运行库。 |
 | Android 10 及更高版本 | `Axiom-Earth-版本号-Android.apk` | 下载 APK 后用系统安装程序安装。更新时直接覆盖安装。 |
 
@@ -16,7 +17,7 @@
 下载完成后，Windows 用户点击「安装并重启」，Android 用户点击「安装更新」并在系统界面确认。升级前请先保存当前工作。
 
 - 个人地图和离线数据保存在本机。首次安装的资料库为空。
-- `windows-arm64.json` 和 `android.json` 是各平台的签名更新清单。手动安装只需下载相应的 ZIP 或 APK。
+- `windows-x64.json`、`windows-arm64.json` 和 `android.json` 是各平台的签名更新清单。手动安装只需下载相应的 ZIP 或 APK。
 - `SHA256SUMS.txt` 供手动核对文件完整性。
 - Axiom 助手由用户自行配置 API 密钥。地图的浏览和本机资料管理可独立使用。
 
